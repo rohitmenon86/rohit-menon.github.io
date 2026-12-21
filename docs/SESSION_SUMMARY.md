@@ -1,5 +1,15 @@
 # Session summary
 
+## 2026-12-21 16:57 CET — Dash Transit news
+
+- Added a homepage news item for the Linux transit widget and linked its public GitHub repository.
+- Kept three news items visible initially.
+- Added the Dash Transit bus icon to the Dash Transit title.
+
+Verification:
+
+- Checked the widget description against its GitHub repository and validated the homepage news markup.
+
 ## 2026-11-24 01:36 CET — Homepage device-theme support
 
 - Added a complete dark palette for the homepage so it follows the device theme like the secondary pages.
@@ -90,24 +100,9 @@ Verification:
 - Rendered and visually inspected both pages before copying the approved PDF.
 - `git diff --check` completed without whitespace errors.
 
-## 2026-10-11 23:30 CEST — Website CV and O-STaR video refresh
-
-- Replaced the downloadable academic CV and industry résumé with the current rebuilt PDFs.
-- Updated the legacy `cv.pdf` academic-CV alias for consistency.
-- Replaced the short O-STaR preview with the supplied full paper video and removed its silent audio track.
-- Replaced the O-STaR poster with the video frame at 02:04.
-
-Verification:
-
-- Confirmed both website downloads match their source PDFs by SHA-256.
-- Confirmed the academic CV is six A4 pages and the industry résumé is two A4 pages.
-- Confirmed neither PDF contains a telephone number in its extracted text.
-- Confirmed the O-STaR video uses browser-compatible H.264 video and contains no audio stream.
-- Visually inspected the 1920 × 1080 O-STaR poster extracted at 02:04.
-- `git diff --check` completed without whitespace errors.
-
 ## Archive
 
+- 2026-10-11 23:30 CEST — Refreshed CV downloads and the O-STaR video and poster.
 - 2026-10-06 13:10 CEST — Added the selected-publication BibTeX download and separate CV-page download links.
 - 2026-10-06 13:05 CEST — Removed phone numbers from both CVs and rebuilt the website downloads.
 - 2026-10-06 10:58 CEST — Updated both CVs to list English C2 and German B2 and replaced the website downloads.

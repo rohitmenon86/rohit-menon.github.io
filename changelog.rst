@@ -1,6 +1,12 @@
 Changelog
 =========
 
+2026-12-21
+----------
+
+* Added homepage news about the Dash Transit Linux desktop widget.
+* Added the Dash Transit bus icon to the news item.
+
 2026-11-24
 ----------
 

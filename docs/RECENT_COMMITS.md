@@ -1,5 +1,10 @@
 # Recent changes
 
+## 2026-12-21 — Dash Transit news
+
+- Added a homepage news item linking to the Dash Transit Linux desktop widget.
+- Added the Dash Transit bus icon beside the news title.
+
 ## 2026-11-24 — Homepage device-theme support
 
 - Added a complete dark homepage palette so the main and secondary pages consistently follow the device theme.
